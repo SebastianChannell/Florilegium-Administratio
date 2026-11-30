@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070606">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Private book administration for Sacrum Florilegium.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Administratio — Sacrum Florilegium</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to book</a>
+<div class="site-shell">
+  <header class="site-header">
+    <button class="sidebar-toggle" id="sidebar-toggle" aria-controls="browse-sidebar" aria-expanded="false" aria-label="Open book index" type="button">›</button>
+    <div class="wordmark"><span>Sacrum Florilegium</span><strong>Administratio</strong></div>
+    <p class="subtitle">Index et cura librorum.</p>
+    <details class="florilegium-menu">
+      <summary>Sites <span aria-hidden="true">⌄</span></summary>
+      <nav aria-label="Sacrum Florilegium sites">
+        <a href="https://sacrumflorilegium.com/">Domus</a>
+        <a href="https://librarium.sacrumflorilegium.com/">Librarium</a>
+        <a href="https://orarium.sacrumflorilegium.com/">Orarium</a>
+      </nav>
+    </details>
+  </header>
+  <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+  <aside id="browse-sidebar" class="browse-sidebar" aria-label="Book index" aria-hidden="true" inert>
+    <div class="browse-sidebar-header"><button class="sidebar-close" id="sidebar-close" type="button" aria-label="Close index">‹</button></div>
+    <div class="browse-sidebar-content">
+      <label class="sr-only" for="search-input">Search titles and authors</label>
+      <input class="search" id="search-input" type="search" autocomplete="off" spellcheck="false" placeholder="Search titles or authors…">
+      <div id="book-count" class="result-count">Loading…</div>
+      <nav class="index-groups" id="book-index" aria-label="Books by classification"></nav>
+      <div class="sidebar-footer"><a href="https://librarium.sacrumflorilegium.com/">Open Librarium</a></div>
+    </div>
+  </aside>
+  <main id="main-content" tabindex="-1">
+    <p class="empty" id="initial-message">Select a book from the index to edit its metadata.</p>
+  </main>
+  <footer class="site-footer">✠ <span>T.A.D.M.N.</span></footer>
+</div>
+</body>
+</html>
