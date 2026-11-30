@@ -1,0 +1,14 @@
+{
+  "name": "florilegium-administratio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "deploy": "wrangler deploy",
+    "check": "node --check src/index.js && node --check public/app.js && node --test"
+  },
+  "devDependencies": {
+    "wrangler": "4.123.0"
+  }
+}
